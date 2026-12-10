@@ -95,10 +95,10 @@
 
       <h4>love.joystick.getJoystickCount</h4>
 
-      <p>Returns the number of joysticks plugged.</p>
+      <p>Returns the number of joysticks Lutro reads, currently 16. Lutro cannot tell which of them are plugged in: an unplugged joystick reports no buttons pressed.</p>
 
       <code>
-<pre>num_plugged = love.joystick.getJoystickCount()</pre>
+<pre>count = love.joystick.getJoystickCount()</pre>
       </code>
 
       <h4>love.joystick.isDown</h4>
